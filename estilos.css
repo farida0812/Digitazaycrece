@@ -1,0 +1,431 @@
+/* ESTILOS GENERALES */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f0f5f8;
+    color: #333;
+    line-height: 1.7;
+}
+
+/* =====================================
+   ENCABEZADO
+===================================== */
+
+header {
+    position: relative;
+    background: linear-gradient(135deg, #063970, #087e8b);
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+header h1 {
+    font-size: 36px;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+/* =====================================
+   MENU DE NAVEGACION
+===================================== */
+
+nav {
+    background-color: #052c50;
+    padding: 18px 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 9px 15px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #087e8b;
+    color: white;
+}
+
+/* =====================================
+   CONTENIDO PRINCIPAL
+===================================== */
+
+section {
+    background-color: white;
+    width: 92%;
+    max-width: 1100px;
+    margin: 35px auto;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.08);
+}
+
+/* =====================================
+   TITULOS
+===================================== */
+
+h2 {
+    color: #087e8b;
+    font-size: 28px;
+    text-align: center;
+    margin-bottom: 22px;
+}
+
+h3 {
+    color: #063970;
+    font-size: 21px;
+    margin-top: 25px;
+    margin-bottom: 12px;
+}
+
+/* =====================================
+   PARRAFOS
+===================================== */
+
+section p {
+    max-width: 950px;
+    margin: 18px auto;
+    font-size: 16px;
+    line-height: 1.8;
+    text-align: justify;
+}
+
+section strong {
+    color: #087e8b;
+}
+
+/* =====================================
+   IMAGENES
+===================================== */
+
+section img {
+    display: block;
+    width: 500px;
+    max-width: 100%;
+    height: auto;
+    margin: 25px auto;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+    transition: transform 0.3s;
+}
+
+section img:hover {
+    transform: scale(1.02);
+}
+
+/* =====================================
+   LISTAS
+===================================== */
+
+ul {
+    max-width: 850px;
+    margin: 20px auto;
+    padding-left: 30px;
+}
+
+li {
+    margin-bottom: 12px;
+    font-size: 16px;
+}
+
+/* =====================================
+   SERVICIOS
+===================================== */
+
+article {
+    background-color: #f0f8fa;
+    padding: 25px;
+    margin: 25px 0;
+    border-left: 5px solid #087e8b;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+article:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+article h3 {
+    color: #087e8b;
+    margin-top: 0;
+}
+
+/* =====================================
+   LINEAS DIVISORIAS
+===================================== */
+
+hr {
+    border: none;
+    height: 3px;
+    background-color: #087e8b;
+}
+
+/* =====================================
+   PIE DE PAGINA
+===================================== */
+
+footer {
+    background-color: #052c50;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+    margin-top: 40px;
+}
+
+footer h3 {
+    color: #55e6a5;
+    margin-top: 0;
+}
+
+footer p {
+    text-align: center;
+    margin: 12px 0;
+}
+
+footer a {
+    color: #55e6a5;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer a:hover {
+    color: white;
+}
+
+/* =====================================
+   RESPONSIVE PARA TABLETAS
+===================================== */
+
+@media screen and (max-width: 768px) {
+
+    header {
+        padding: 25px 15px;
+    }
+
+    header h1 {
+        font-size: 29px;
+    }
+
+    nav {
+        gap: 5px;
+    }
+
+    nav a {
+        font-size: 14px;
+        padding: 8px 10px;
+    }
+
+    section {
+        width: 94%;
+        padding: 25px;
+        margin: 25px auto;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+    h3 {
+        font-size: 19px;
+    }
+
+    section img {
+        width: 100%;
+    }
+}
+
+/* =====================================
+   RESPONSIVE PARA CELULARES
+===================================== */
+
+@media screen and (max-width: 480px) {
+
+    body {
+        font-size: 14px;
+    }
+
+    header {
+        padding: 22px 10px;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 5px;
+        padding: 12px;
+    }
+
+    nav a {
+        width: 90%;
+        text-align: center;
+        font-size: 15px;
+    }
+
+    section {
+        width: 94%;
+        padding: 18px;
+        margin: 18px auto;
+    }
+
+    h2 {
+        font-size: 21px;
+    }
+
+    h3 {
+        font-size: 18px;
+    }
+
+    section p {
+        font-size: 14px;
+        text-align: left;
+    }
+
+    section img {
+        width: 100%;
+        height: auto;
+    }
+
+    article {
+        padding: 18px;
+        margin: 18px 0;
+    }
+
+    li {
+        font-size: 14px;
+    }
+
+    footer {
+        padding: 25px 15px;
+    }
+
+    footer p {
+        font-size: 13px;
+    }
+}
+
+/* BOTONES */
+#inicio button {
+    background-color: #087e8b;
+    color: white;
+    padding: 12px 22px;
+    margin: 8px 5px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* EFECTO AL PASAR EL CURSOR */
+
+#inicio button:hover {
+    background-color: #063970;
+    transform: scale(1.05);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* ALINEACION DE LOS BOTONES */
+
+#inicio button {
+    display: inline-block;
+}
+
+/* ESPACIO DEL TITULO INTERACTIVO */
+
+#inicio h3 {
+    text-align: center;
+    margin-top: 25px;
+    margin-bottom: 15px;
+}
+
+.menu-superior {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.barra-superior select {
+    width: 230px;
+    height: 48px;
+    padding: 8px 10px;
+    box-sizing: border-box;
+    border: 4px solid #2196F3;
+    border-radius: 10px;
+    font-size: 18px;
+    background-color: white;
+    display: inline-block;
+}
+
+.barra-superior {
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    left: auto;
+}
+
+/* Botón Ir al inicio */
+.boton-inicio {
+    display: inline-block;
+    background-color: #0878C9;
+    color: white;
+    padding: 14px 28px;
+    border: 2px solid #0878C9;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+/* Efecto al pasar el mouse */
+.boton-inicio:hover {
+    background-color: #034B80;
+    border-color: #034B80;
+    color: white;
+    transform: scale(1.08);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+}
+
+.formulario {
+    background-color: #F5FAFF;
+    border: 1px solid #BBDDF5;
+    border-radius: 5px;
+    padding: 10px;
+}
+
+.formulario button {
+    background-color: #0878C9;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 10px 15px;
+    border: 2px solid #0878C9;
+    border-radius: 6px;
+    cursor: pointer;
+}
